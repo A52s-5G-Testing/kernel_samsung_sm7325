@@ -1,4 +1,9 @@
 #
+# KernelSU-Next
+#
+CONFIG_KSU=y
+
+#
 # Automatically generated file; DO NOT EDIT.
 # Linux/arm64 5.4.254 Kernel Configuration
 #
